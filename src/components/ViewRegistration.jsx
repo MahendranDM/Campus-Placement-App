@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
+import NavBar from "./NavBar";
 
 
 const ViewRegistration = () => {
@@ -23,7 +24,7 @@ const ViewRegistration = () => {
 
   return (
     <div>
-
+<NavBar/>
 
       <div className="container mt-4">
 

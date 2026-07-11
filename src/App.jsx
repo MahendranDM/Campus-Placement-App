@@ -7,16 +7,25 @@ import AddRegistration from './components/AddRegistration'
 import SearchRegistration from './components/SearchRegistration'
 import DeleteRegister from './components/DeleteRegister'
 import ViewRegistration from './components/ViewRegistration'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-    <AddRegistration/>
-<SearchRegistration/>
-<DeleteRegister/>
-<ViewRegistration/>
+   <BrowserRouter>
+   
+   <Routes>
+  <Route path="/" element={<ViewRegistration />} />
+  <Route path="/add" element={<AddRegistration />} />
+  <Route path="/search" element={<SearchRegistration />} />
+  <Route path="/delete" element={<DeleteRegister />} />
+</Routes>
+   
+   
+   
+   </BrowserRouter>
 
 
     </>
