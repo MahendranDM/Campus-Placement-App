@@ -1,9 +1,10 @@
 import React from 'react'
+import NavBar from './NavBar'
 
 const AddRegistration = () => {
   return (
     <div>
-        
+       <NavBar/> 
 
 <div className="container mt-4">
   <div className="row">
