@@ -6,6 +6,7 @@ import './App.css'
 import AddRegistration from './components/AddRegistration'
 import SearchRegistration from './components/SearchRegistration'
 import DeleteRegister from './components/DeleteRegister'
+import ViewRegistration from './components/ViewRegistration'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,7 +16,7 @@ function App() {
     <AddRegistration/>
 <SearchRegistration/>
 <DeleteRegister/>
-
+<ViewRegistration/>
 
 
     </>
